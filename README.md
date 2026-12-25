@@ -68,9 +68,9 @@ Ekstrak berkas proyek lalu buka `index.html` di browser modern. Tidak perlu inst
 ## 8. Tautan Karya
 
 - **Website yang sudah di-deploy:** https://bengkelg10.netlify.app/
-- **Repository source code:** [https://github.com/...]
-- **Video demo (maksimal 3 menit):** [https://...]
-- **Dokumen ringkasan PDF (3 sampai 5 halaman):** [Tautan atau nama file]
+- **Repository source code:** https://github.com/AbdielMaulanaZulfan/axis-2026-Benva-team
+- **Video demo (maksimal 3 menit):** https://youtu.be/DmOVh8TKSsw?is=ozGWCE9wfViO-_0n
+- **Dokumen ringkasan PDF (3 sampai 5 halaman):** TIM BENVA
 
 Pastikan seluruh tautan dapat diakses oleh dewan juri selama penjurian.
 
@@ -85,7 +85,9 @@ Jika aplikasi memerlukan login, sediakan akun demonstrasi. **Kirimkan kredensial
 
 ## 11. Lisensi dan Atribusi
 
-[Jelaskan lisensi karya dan atribusi untuk library, ikon, aset, serta sumber pihak ketiga yang digunakan.]
+- **Lisensi karya:** MIT License.
+- **Font:** Poppins dari Google Fonts (SIL Open Font License).
+- **Aset:** gambar QRIS digunakan untuk simulasi pembayaran bengkel.
 
 ---
 
