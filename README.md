@@ -70,7 +70,7 @@ Ekstrak berkas proyek lalu buka `index.html` di browser modern. Tidak perlu inst
 - **Website yang sudah di-deploy:** https://bengkelg10.netlify.app/
 - **Repository source code:** https://github.com/AbdielMaulanaZulfan/axis-2026-Benva-team
 - **Video demo (maksimal 3 menit):** https://youtu.be/DmOVh8TKSsw?is=ozGWCE9wfViO-_0n
-- **Dokumen ringkasan PDF (3 sampai 5 halaman):** TIM BENVA
+- **Dokumen ringkasan PDF (3 sampai 5 halaman):** https://ap.wps.com/cms/docs/d/cbPaesYRboAAlXFs?platform=pc&refer=copylink&sa=601.1359  
 
 Pastikan seluruh tautan dapat diakses oleh dewan juri selama penjurian.
 
